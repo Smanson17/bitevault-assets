@@ -1,0 +1,101 @@
+{
+  "status": "draft",
+  "instagram": {
+    "date": "2026-12-26",
+    "slot": "carousel",
+    "id": "list-2026-12-26",
+    "type": "list",
+    "list": "2026-12-26",
+    "reviewed": "",
+    "review": "",
+    "media": [
+      {
+        "path": "marketing/out/top-five/2026-12-26/01.png",
+        "sha256": "87556d93dd70311556ab5c648f6dde8dd8a1b4976c1434454273547552b5fae6"
+      },
+      {
+        "path": "marketing/out/top-five/2026-12-26/02.png",
+        "sha256": "f7f29a9564a4e529ed080239d8bdbfa0789f69d4251e30a10b727de393e2dd78"
+      },
+      {
+        "path": "marketing/out/top-five/2026-12-26/03.png",
+        "sha256": "740339cef2c587990f595a2da9d64ab23c738fa33523c98ef10011465f15a0b9"
+      },
+      {
+        "path": "marketing/out/top-five/2026-12-26/04.png",
+        "sha256": "5dbe07d67fb358e100e290b672cec0263396ac99d4bf3bdeaa87e3226fd9d9f7"
+      },
+      {
+        "path": "marketing/out/top-five/2026-12-26/05.png",
+        "sha256": "3ae21e594beb89f460d6dd9af95f537dc8e324180a6ee928898d2467b94f118e"
+      },
+      {
+        "path": "marketing/out/top-five/2026-12-26/06.png",
+        "sha256": "6f0a557ef4925dfec5a0ac5893f01db19719b2d92c42541b13a23b6223e934ea"
+      },
+      {
+        "path": "marketing/out/top-five/2026-12-26/07.png",
+        "sha256": "cf592d0df3a6c199c567a2cf4271928a52639e4fe754c5134f80568a30f23f81"
+      }
+    ],
+    "caption": "Our top five ramen in Melbourne, the shops the city's food guides name most.\n\nSend this to whoever you're getting ramen with this week.\n\n1. Hakata Gensuke, Melbourne CBD\n2. Mr Ramen San, Melbourne CBD\n3. Shujinko, Melbourne CBD\n4. Shop Ramen, Fitzroy\n5. Snow Monkey Ramen, Melbourne CBD\n\nGive them a follow and tell them we sent you: @hakatagensuke, @mrramensan, @shujinko.official, @shopramen, @snowmonkeyramen.\n\nNot our picks. Curated from 11 Melbourne food guides. Share this post directly with BiteVault and all five land on your map.\n\nFull guide and BiteVault Collection: bitevault.app/guides/melbourne/ramen\n\nFollow @bitevaultapp for more curated city food guides.\n\nFree on iPhone and Android, and at bitevault.app (link in bio).\n\n#bitevault #ramen #japanesefood #melbournefood #wheretoeat",
+    "alt": [
+      "Cover: Top 5 ramen in Melbourne. Not our picks. Curated from 11 Melbourne food guides. Find the list at bitevault.app/guides or share this post directly with BiteVault.",
+      "Number 1 of five: Hakata Gensuke, Melbourne CBD (also Carlton, Hawthorn, Carnegie and another in the CBD), A clean sweep. The only spot named in every Melbourne food guide we checked. Photo from @hakatagensuke: A red Hakata Gensuke bowl of signature tonkotsu ramen topped with chashu pork, wood ear mushrooms and spring onion.",
+      "Number 2 of five: Mr Ramen San, Melbourne CBD, Tied across 9 Melbourne food publications in the guides we counted.",
+      "Number 3 of five: Shujinko, Melbourne CBD (also Brunswick, Glen Waverley, Springvale and 3 more in the CBD), Tied across 9 Melbourne food publications in the guides we counted. Photo from @shujinko.official: Chopsticks lifting fresh noodles from Shujinko's blue ceramic ramen bowl.",
+      "Number 4 of five: Shop Ramen, Fitzroy (also Preston and Brunswick), Consistent pick across 8 Melbourne food publications we counted.",
+      "Number 5 of five: Snow Monkey Ramen, Melbourne CBD (also South Yarra, Brunswick and Collingwood), Backed by 7 Melbourne publishers, finishing ahead of 22 other spots for fifth. Photo from @snowmonkeyramen: Chopsticks lifting noodles from a steaming dark ceramic bowl of Snow Monkey Ramen.",
+      "Closer: Save all five to your map at bitevault.app/guides or share this post directly with BiteVault, with a phone showing the five Melbourne ramen shops on the BiteVault map."
+    ],
+    "story": {
+      "path": "marketing/out/top-five/2026-12-26/reel.mp4",
+      "sha256": "913a18e19a597391e2cf9be0fd8a30cd740b4ad9066f9a4da4830f72e2bf12a3",
+      "reviewed": "",
+      "review": ""
+    }
+  },
+  "tiktok": {
+    "date": "2026-12-26",
+    "id": "list-2026-12-26",
+    "type": "list",
+    "list": "2026-12-26",
+    "reviewed": "",
+    "review": "",
+    "media": [
+      {
+        "path": "marketing/out/top-five/2026-12-26/tiktok/01.png",
+        "sha256": "0b6b6dfc1646a5fe89c480b3a6754214fb7ad06f5a23f0115c4e4be0770b89c2"
+      },
+      {
+        "path": "marketing/out/top-five/2026-12-26/tiktok/02.png",
+        "sha256": "6b6f8438e020a0a70a9301baedc755e3e3d38fdac3c6825d2592e41a871a90b4"
+      },
+      {
+        "path": "marketing/out/top-five/2026-12-26/tiktok/03.png",
+        "sha256": "cf8985b9fd922d879a41e55d56eb0ffd419eddcbc24f9d0736cfcab664148a18"
+      },
+      {
+        "path": "marketing/out/top-five/2026-12-26/tiktok/04.png",
+        "sha256": "31f85960bd5f79a9ba86e6a94f6e6c7fd4e364ebb1794d7eeed2e87521071c74"
+      },
+      {
+        "path": "marketing/out/top-five/2026-12-26/tiktok/05.png",
+        "sha256": "9a03af4595e0ca72ac5ba1adf38c07d6e247b410bc7680f70aac9f4ea724c0fc"
+      },
+      {
+        "path": "marketing/out/top-five/2026-12-26/tiktok/06.png",
+        "sha256": "7477b36c0a2ad4a53b7b5a1512386b2d586186ebc0189449968557409399480c"
+      },
+      {
+        "path": "marketing/out/top-five/2026-12-26/tiktok/07.png",
+        "sha256": "3439932cc4af302bdd5c3fa88890ecf71a7e7ebc6edb46a43747a36a8c686516"
+      },
+      {
+        "path": "marketing/out/top-five/2026-12-26/tiktok/08.png",
+        "sha256": "2390cd0a32a5c8209b2bb20851dd1c28d8474e7b79edf2ebbc8a9b93fea5aa50"
+      }
+    ],
+    "caption": "Our top five ramen in Melbourne, the shops the city's food guides name most.\n\nSend this to whoever you're getting ramen with this week.\n\n1. Hakata Gensuke, Melbourne CBD\n2. Mr Ramen San, Melbourne CBD\n3. Shujinko, Melbourne CBD\n4. Shop Ramen, Fitzroy\n5. Snow Monkey Ramen, Melbourne CBD\n\nNot our picks. Curated from 11 Melbourne food guides. Share this post directly with BiteVault and all five land on your map.\n\nFree on iPhone and Android, and at bitevault.app.\n\n#bitevault #ramen #japanesefood #melbournefood #wheretoeat"
+  }
+}
