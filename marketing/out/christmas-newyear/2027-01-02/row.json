@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "slot": "carousel",
+  "id": "ny-2027-01-02",
+  "type": "carousel",
+  "feature": "places-to-try-2027",
+  "media": [
+    {
+      "path": "marketing/out/christmas-newyear/2027-01-02/01.png",
+      "sha256": "43013f83e8a35cb1f0b6b69a492378b7c4eae5b9d78927495348664d3055c325"
+    },
+    {
+      "path": "marketing/out/christmas-newyear/2027-01-02/02.png",
+      "sha256": "3b1eaf27e5d4a93ab0bd4306a3e931f437982539c459df6fe8678ab2b1b53e16"
+    },
+    {
+      "path": "marketing/out/christmas-newyear/2027-01-02/03.png",
+      "sha256": "3335c9a79a8e4a5218683f6fae3fc8c0cd5314e6ab7cc219a4701bc432a47c94"
+    },
+    {
+      "path": "marketing/out/christmas-newyear/2027-01-02/04.png",
+      "sha256": "fe577708dda3da34d5306d401d33ac5c6adef254789ba218d1750b2e9f2cda3f"
+    },
+    {
+      "path": "marketing/out/christmas-newyear/2027-01-02/05.png",
+      "sha256": "f8852bb7c3fc0faa62fcbe71de301f9283713253ab308017ef13094fa0ce3b65"
+    },
+    {
+      "path": "marketing/out/christmas-newyear/2027-01-02/06.png",
+      "sha256": "d5f978d60f9db581a5884ad3ff79f249e1f14adea2826861477d2f2d1a681929"
+    },
+    {
+      "path": "marketing/out/christmas-newyear/2027-01-02/07.png",
+      "sha256": "b380201a5ddbd2b3c70f0c8b356584e33b633feac0c7ea47bb89c7e3849104e0"
+    }
+  ],
+  "caption": "Build your 2027 places-to-try map from the cafes and bakeries you see on Reels.\n\nSend this to the friend you are trying new spots with in 2027.\n\nSave places from Reels into BiteVault, then filter your map to the ones you have not visited yet and pick one for the weekend.\n\nFollow @bitevaultapp for more ways to keep the food you find online.\n\nFree on iPhone and Android, and at bitevault.app (link in bio).\n\n#bitevault #foodmap #cafehopping #melbourneeats #wheretoeat",
+  "alt": [
+    "01.png: Bold black headline 'Your 2027 places to try' with a pink offset shadow on a cream ground, line 'Saved from Reels, pinned on your map', pink squiggle and black dot grid beside a bright cafe interior photo, and below it BiteVault's Melbourne map showing saved pins.",
+    "02.png: Headline 'Paste the link, check the pin' and line 'Confirm the venue before it lands on your map' over BiteVault's Confirm venue screen with a map preview and venue fields.",
+    "03.png: Headline 'Saved straight to your Vault' over BiteVault's confirmation card showing View on map and Done buttons.",
+    "04.png: Headline 'Filter to spots not yet visited' over BiteVault's map filter sheet with Visited set to To try.",
+    "05.png: Headline 'Tap a pin for hours and directions' over BiteVault's Melbourne map showing a saved bakery pin and its card with today's hours and Navigate.",
+    "06.png: Photo of a bakery counter filled with golden pastries and croissants above the words 'Pick one this weekend'.",
+    "07.png: Closing card with the BiteVault icon, 'Map your 2027 food spots', 'Available now on iPhone, Android and the web', App Store and Google Play badges and bitevault.app, with Memphis shapes in the corners."
+  ],
+  "story": {
+    "path": "marketing/out/christmas-newyear/2027-01-02/reel.mp4",
+    "sha256": "33b340e0a3ac0c704b5be033f5ae15b8333ef19eee28c8b3e5e15e477a44ebfe"
+  }
+}

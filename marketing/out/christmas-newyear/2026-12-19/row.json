@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-19",
+  "slot": "carousel",
+  "id": "xmas-2026-12-19",
+  "type": "carousel",
+  "feature": "christmas-mains-collection",
+  "media": [
+    {
+      "path": "marketing/out/christmas-newyear/2026-12-19/01.png",
+      "sha256": "558f85a03e8467efef84417b03b9bd4b4656350ec6ae6ecc87817e8564a83a99"
+    },
+    {
+      "path": "marketing/out/christmas-newyear/2026-12-19/02.png",
+      "sha256": "a83e0e7904169eacf7a24c58002bc11a89aae9e419ae85b32e8c03cbc6a6117b"
+    },
+    {
+      "path": "marketing/out/christmas-newyear/2026-12-19/03.png",
+      "sha256": "d21662ce5df738941cd855e695bee29e7c942ec65a8d0202e623a280d56471a2"
+    },
+    {
+      "path": "marketing/out/christmas-newyear/2026-12-19/04.png",
+      "sha256": "b3011bdcf8ab2d0d959e83465b26a01781114b51ab3e718165bc54bb197d65f5"
+    },
+    {
+      "path": "marketing/out/christmas-newyear/2026-12-19/05.png",
+      "sha256": "a73a758ab2c71e5c9d0666f3e2031870a15d3a9180ecb735f145453abeec3218"
+    },
+    {
+      "path": "marketing/out/christmas-newyear/2026-12-19/06.png",
+      "sha256": "716da83293cdf53c65009b3b6a07c5b53e6c0d3e3126511aea47be0b599c7f83"
+    },
+    {
+      "path": "marketing/out/christmas-newyear/2026-12-19/07.png",
+      "sha256": "79c899751f6c10aa19f8e488a66b4a6e1ce9e86e29d00b9b3fe6efc7e7adc028"
+    }
+  ],
+  "caption": "Christmas lunch saved from Reels into one tidy collection.\n\nSend this to whoever is planning the Christmas Day spread.\n\nKeep the prawn cocktail, warm rosemary focaccia and tiramisu coupes together in one collection in your Vault, with the ingredients and steps ready to cook.\n\nFollow @bitevaultapp for more ways to keep the food you find online.\n\nFree on iPhone and Android, and at bitevault.app (link in bio).\n\n#bitevault #christmaslunch #christmasrecipes #melbournefood #easyrecipes",
+  "alt": [
+    "01.png: Christmas red ground with white, gold and green word tiles reading 'Christmas lunch, saved from Reels', black tile 'Starters, sides and dessert in one collection', white snowflake and gold star beside a plate of fresh burrata with blistered cherry tomatoes and basil, and below it the header of BiteVault's Christmas lunch collection.",
+    "02.png: Deep green ground with word tiles 'The whole Christmas menu' and line 'Starters, sides and dessert together' over BiteVault's Christmas lunch collection, with Add recipes and Share buttons above cards for Christmas prawn cocktail, Burrata with blistered cherry tomatoes, Cherry tomato and rosemary focaccia and Christmas pavlova with strawberries.",
+    "03.png: Red ground with word tiles 'Prawns for the table' over the Ingredients card for Christmas prawn cocktail in BiteVault listing 1 kg cooked king prawns, mayonnaise, tomato sauce, Worcestershire sauce, lemons and parsley.",
+    "04.png: Green ground with word tiles 'Warm focaccia on the side' over the Cherry tomato and rosemary focaccia recipe page in BiteVault showing its photograph, 45 mins, Easy, Serves 8 and full description.",
+    "05.png: Red ground with word tiles 'Tiramisu coupes for dessert' over the Tiramisu coupes recipe page in BiteVault showing espresso-soaked sponge fingers and mascarpone cream, 25 mins, Easy, Serves 6 and full description.",
+    "06.png: Green ground with a sticker-framed photo of peeled king prawns on ice in a chilled metal bowl above word tiles reading 'Ready for Christmas Day'.",
+    "07.png: Red closing card with white snowflakes and gold stars in the corners, the BiteVault icon, 'Keep Christmas lunch in one Vault', 'Available now on iPhone, Android and the web', App Store and Google Play badges and bitevault.app."
+  ],
+  "story": {
+    "path": "marketing/out/christmas-newyear/2026-12-19/reel.mp4",
+    "sha256": "efe3ca4345433556894da546338079a6c6b2e9822e863f4810f217f62506ad87"
+  }
+}
