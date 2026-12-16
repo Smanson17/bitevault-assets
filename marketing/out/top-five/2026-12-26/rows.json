@@ -11,7 +11,7 @@
     "media": [
       {
         "path": "marketing/out/top-five/2026-12-26/01.png",
-        "sha256": "87556d93dd70311556ab5c648f6dde8dd8a1b4976c1434454273547552b5fae6"
+        "sha256": "0c5229ed8b89ccccc80966802293aee095ae5a3811dd204e556e8cf1e18f3238"
       },
       {
         "path": "marketing/out/top-five/2026-12-26/02.png",
@@ -50,7 +50,7 @@
     ],
     "story": {
       "path": "marketing/out/top-five/2026-12-26/reel.mp4",
-      "sha256": "913a18e19a597391e2cf9be0fd8a30cd740b4ad9066f9a4da4830f72e2bf12a3",
+      "sha256": "f382cd5a2184bc4d9ec9857cbccacf2f0f6d080877c8711271c1d673babe684e",
       "reviewed": "",
       "review": ""
     }
@@ -69,7 +69,7 @@
       },
       {
         "path": "marketing/out/top-five/2026-12-26/tiktok/02.png",
-        "sha256": "6b6f8438e020a0a70a9301baedc755e3e3d38fdac3c6825d2592e41a871a90b4"
+        "sha256": "ff7e2cf4eceab7d170252641ebf1afb751f0b22d7f47451ad52c0b77d9b537e1"
       },
       {
         "path": "marketing/out/top-five/2026-12-26/tiktok/03.png",
