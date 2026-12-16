@@ -1,7 +1,7 @@
 01.png: Cover: Top 5 cafes in Melbourne. Not our picks. Curated from 13 Melbourne food guides. Find the list at bitevault.app/guides or share this post directly with BiteVault.
 02.png: Number 1 of five: Top Paddock, Richmond, Clear number one across Melbourne's food guides, ahead by 2 guides.
-03.png: Number 2 of five: Higher Ground, Melbourne CBD, Tied across 6 Melbourne food publications in the guides we counted.
-04.png: Number 3 of five: Proud Mary, Collingwood, Tied across 6 Melbourne food publications in the guides we counted.
-05.png: Number 4 of five: Ophelia, Northcote, Tied across 5 Melbourne food publications in the guides we counted.
-06.png: Number 5 of five: Terror Twilight, Collingwood, Tied across 5 Melbourne food publications in the guides we counted.
+03.png: Number 2 of five: Higher Ground, Melbourne CBD, Tied across 6 food publications in the guides we counted.
+04.png: Number 3 of five: Proud Mary, Collingwood, Tied across 6 food publications in the guides we counted.
+05.png: Number 4 of five: Ophelia, Northcote, Tied across 5 food publications in the guides we counted.
+06.png: Number 5 of five: Terror Twilight, Collingwood, Tied across 5 food publications in the guides we counted.
 07.png: Closer: Save all five to your map at bitevault.app/guides or share this post directly with BiteVault, with a phone showing the BiteVault map.
