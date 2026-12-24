@@ -1,0 +1,110 @@
+{
+  "status": "draft",
+  "instagram": {
+    "date": "2027-01-02",
+    "slot": "carousel",
+    "id": "list-2027-01-02",
+    "type": "list",
+    "list": "2027-01-02",
+    "reviewed": "",
+    "review": "",
+    "media": [
+      {
+        "path": "marketing/out/top-five/2027-01-02/01.png",
+        "sha256": "5331a71584a580726e00cd88193c3c5eff90468d30cce21bcf95902ea36a3d80"
+      },
+      {
+        "path": "marketing/out/top-five/2027-01-02/02.png",
+        "sha256": "b3bbb591c6a303d2c86e09092df1236711bccac1e06d0d4728826c64b6e8ebd4"
+      },
+      {
+        "path": "marketing/out/top-five/2027-01-02/03.png",
+        "sha256": "945163b9eae7bd009c2946b2657aa52b9e8f32cecb55040b690154c7f13ea704"
+      },
+      {
+        "path": "marketing/out/top-five/2027-01-02/04.png",
+        "sha256": "fc10182ceae120c96fd35b58a12ca927319d34a5591725dc8e4e3ccbc859aca8"
+      },
+      {
+        "path": "marketing/out/top-five/2027-01-02/05.png",
+        "sha256": "1e7ac4005174d7533c7508c01609a0517cc72a6a64b67405e1df70fc2a2f1e79"
+      },
+      {
+        "path": "marketing/out/top-five/2027-01-02/06.png",
+        "sha256": "a466faa0e460034cce4bcdc5c8904d195f76cc8610c9c08f7ba10db9f2ca832a"
+      },
+      {
+        "path": "marketing/out/top-five/2027-01-02/07.png",
+        "sha256": "cd04b57b7b00a4b64b921d339d0fb25dbaef420ceaaecc75fc1c3b5a38703bf7"
+      }
+    ],
+    "caption": "The top five Indian restaurants in Melbourne, the ones the food guides name most.\n\nSend this to whoever always picks the curry spot.\n\n1. Delhi Streets, Melbourne CBD\n2. Daughter In Law, Melbourne CBD\n3. Horn Please, Fitzroy North\n4. Kolkata Cricket Club, Southbank\n5. Elchi, Melbourne CBD\n\nGive them a follow and tell them we sent you: @delhistreets, @daughterinnlaw, @hornplease, @kolkatacricket_club, @elchirestaurant.\n\nNot our picks. Curated from 11 Melbourne food guides. Share this post directly with BiteVault and all five land on your map.\n\nFull guide and BiteVault Collection: bitevault.app/guides/melbourne/indian-restaurants\n\nFollow @bitevaultapp for more curated city food guides.\n\nFree on iPhone and Android, and at bitevault.app (link in bio).\n\n#bitevault #indianfood #curry #melbournefood #wheretoeat",
+    "alt": [
+      "Cover: Top 5 Indian restaurants in Melbourne. Not our picks. Curated from 11 Melbourne food guides. Find the list at bitevault.app/guides or share this post directly with BiteVault. Photo from @kolkatacricket_club: Candlelit dining spread at Kolkata Cricket Club with spiced king prawns, charred naan, curry, saag paneer and red wine.",
+      "Number 1 of five: Delhi Streets, Melbourne CBD, Backed by 9 publishers, finishing in a 3-way tie across the city's guides. Photo from @delhistreets: Overhead timber table spread at Delhi Streets with butter chicken, dal, chaat, naan, saffron rice and chutneys.",
+      "Number 2 of five: Daughter In Law, Melbourne CBD (also South Yarra), Backed by 9 publishers, finishing in a 3-way tie across the city's guides. Photo from @daughterinnlaw: Brass pot of saffron rice surrounded by bowls of curry, charred garlic naan, pappadums and pomegranate raita on an embroidered orange runner.",
+      "Number 3 of five: Horn Please, Fitzroy North, Backed by 9 publishers, finishing in a 3-way tie across the city's guides. Photo from @hornplease: Horn Please brass thali platter holding curries, folded charred naan, spiced rice and raita on a warm terracotta table.",
+      "Number 4 of five: Kolkata Cricket Club, Southbank, Tied across 8 food publications in the guides we counted. Photo from @kolkatacricket_club: Hands serving charred paneer over vibrant green saag topped with a blistered red chilli at Kolkata Cricket Club.",
+      "Number 5 of five: Elchi, Melbourne CBD, Tied across 8 food publications in the guides we counted. Photo from @elchirestaurant: Plated spiced tandoori entree garnished with a crisp green herb tuile beside a glass of red wine on a warm timber table at Elchi.",
+      "Closer: Save all five to your map at bitevault.app/guides or share this post directly with BiteVault, with a phone showing the five Melbourne Indian restaurants on the BiteVault dark map."
+    ],
+    "story": {
+      "path": "marketing/out/top-five/2027-01-02/reel.mp4",
+      "sha256": "962b91beeaa5d1d08f311aad6e826ebe23ee7a4e5ece21a219df804eb457a475",
+      "reviewed": "",
+      "review": ""
+    }
+  },
+  "tiktok": {
+    "date": "2027-01-02",
+    "id": "list-2027-01-02",
+    "type": "list",
+    "list": "2027-01-02",
+    "reviewed": "",
+    "review": "",
+    "media": [
+      {
+        "path": "marketing/out/top-five/2027-01-02/tiktok/01.png",
+        "sha256": "e72cd0fe2c7f26dd7a24cd9b6fde0380eb614245167a17b56f7e142a9702dd04"
+      },
+      {
+        "path": "marketing/out/top-five/2027-01-02/tiktok/02.png",
+        "sha256": "dcfa1cf803b86cb860fc579b46ff777f47b7bfc8d2edaae0944bf283c4954bfe"
+      },
+      {
+        "path": "marketing/out/top-five/2027-01-02/tiktok/03.png",
+        "sha256": "fe95f59f62d55774294fbfe45c662bb4b1ed1297073d9bb9830d9e5d12e0ec63"
+      },
+      {
+        "path": "marketing/out/top-five/2027-01-02/tiktok/04.png",
+        "sha256": "da192cfe8c001fcaee53f29065514f420c7ba518c4047e98cd973f76fe1ac5ce"
+      },
+      {
+        "path": "marketing/out/top-five/2027-01-02/tiktok/05.png",
+        "sha256": "bbd7caf69a6b87a1ef930066bb2d655ad258ccb10e6b3a9963b4f3a503457af0"
+      },
+      {
+        "path": "marketing/out/top-five/2027-01-02/tiktok/06.png",
+        "sha256": "e8c8faf58945a3d2eb86e8ca1eb8c922da18e06a2b0bbe4e6b2e9b1caaa21dd9"
+      },
+      {
+        "path": "marketing/out/top-five/2027-01-02/tiktok/07.png",
+        "sha256": "2ccf0a929cb4e62d2f8b545800ac0083eae200c0f8067c9d8624b6cbdcfb9c84"
+      },
+      {
+        "path": "marketing/out/top-five/2027-01-02/tiktok/08.png",
+        "sha256": "153e3ab542983dfbf1a9723213d8dbd7a1ba111425567211cd4fbc0fe89009d4"
+      }
+    ],
+    "video": {
+      "path": "marketing/out/top-five/2027-01-02/bitevault-top5-indian-2027-01-02-tt30-9x16.mp4",
+      "sha256": "a5dda5af9efbd8438677ad4ddc29709ff9a7b50ec938bba8c8d5447ff9a6d20b",
+      "cover": {
+        "t": 1
+      },
+      "track": "485",
+      "offset": 20
+    },
+    "caption": "The top five Indian restaurants in Melbourne, the ones the food guides name most.\n\nSend this to whoever always picks the curry spot.\n\n1. Delhi Streets, Melbourne CBD\n2. Daughter In Law, Melbourne CBD\n3. Horn Please, Fitzroy North\n4. Kolkata Cricket Club, Southbank\n5. Elchi, Melbourne CBD\n\nNot our picks. Curated from 11 Melbourne food guides. Share this post directly with BiteVault and all five land on your map.\n\nFree on iPhone and Android, and at bitevault.app.\n\n#bitevault #indianfood #curry #melbournefood #wheretoeat"
+  }
+}

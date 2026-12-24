@@ -1,0 +1,110 @@
+<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet"><style>
+  *{box-sizing:border-box}html,body{margin:0;background:#000}
+  .post{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0E131B;color:#F4F6FA;font-family:"Be Vietnam Pro",sans-serif;font-variant-numeric:tabular-nums}
+  .credit{font:500 20px/1.1 "Be Vietnam Pro",sans-serif;color:#B7C0CC;text-align:right}
+  .serif{font-family:"Fraunces",Georgia,serif;font-weight:800;letter-spacing:-0.025em;text-wrap:balance}
+  .url{color:#86C2BB;font-weight:700}
+  .nowrap{white-space:nowrap}
+  .pending{background:#18202B;display:flex;align-items:center;justify-content:center;text-align:center}
+  .ph-pending{font:600 34px/1.35 "Be Vietnam Pro",sans-serif;color:#B7C0CC}
+
+  /* IG Cover */
+  .cv-photo{position:absolute;left:0;top:0;width:1080px;height:786px;background-size:cover;background-position:center}
+  .cv-logo{position:absolute;left:64px;top:56px;width:72px;height:72px;border-radius:18px;box-shadow:0 2px 10px rgba(0,0,0,0.28)}
+  .cv-credit{position:absolute;right:64px;top:800px}
+  .cv-body{position:absolute;left:64px;right:64px;top:844px}
+  .cv-title{font-size:100px;line-height:0.98;margin:0}
+  .cv-count{font:500 34px/1.3 "Be Vietnam Pro",sans-serif;color:#B7C0CC;margin:20px 0 0}
+  .cv-cta{position:absolute;left:64px;right:64px;bottom:56px;font:500 34px/1.38 "Be Vietnam Pro",sans-serif;color:#F4F6FA;margin:0}
+  .cv-cta b{font-weight:700}
+
+  /* IG Venue */
+  .v-photo{position:absolute;left:0;top:0;width:1080px;height:760px;background-size:cover;background-position:center}
+  .v-credit{position:absolute;right:64px;top:774px}
+  .v-body{position:absolute;left:64px;right:64px;top:818px;bottom:60px;display:flex;flex-direction:column;justify-content:space-between}
+  .v-head{display:flex;align-items:baseline;gap:24px}
+  .v-rank{font:800 76px/1 "Plus Jakarta Sans",sans-serif;color:#86C2BB;letter-spacing:-0.03em;flex:none}
+  .v-name{font-size:94px;line-height:1;margin:0;white-space:nowrap;text-wrap:nowrap}
+  .v-where{font:600 36px/1.28 "Be Vietnam Pro",sans-serif;color:#F4F6FA;margin:14px 0 0}
+  .v-also{font:500 30px/1.3 "Be Vietnam Pro",sans-serif;color:#B7C0CC;margin:4px 0 0;max-width:860px}
+  .v-proof{border-top:2px solid rgba(255,255,255,0.15);padding-top:24px}
+  .v-why{font:600 35px/1.34 "Be Vietnam Pro",sans-serif;color:#F4F6FA;margin:0;text-wrap:pretty}
+  .v-pubs{font:500 30px/1.32 "Be Vietnam Pro",sans-serif;color:#B7C0CC;margin:14px 0 0}
+
+  /* IG Closer */
+  .cl{position:absolute;left:64px;top:56px}
+  .cl-brand{display:flex;align-items:center;gap:16px;font:800 38px/1 "Plus Jakarta Sans",sans-serif}
+  .cl-brand img{width:60px;height:60px;border-radius:15px}
+  .cl-mid{position:absolute;left:64px;right:64px;top:172px;bottom:188px;display:flex;align-items:center;justify-content:space-between;gap:48px}
+  .cl-left{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:52px}
+  .cl-title{font-size:94px;line-height:0.98;margin:0}
+  .way-v{font:800 36px/1.18 "Plus Jakarta Sans",sans-serif;letter-spacing:-0.015em;color:#F4F6FA}
+  .way-v.url{color:#86C2BB}
+  .way-d{font:500 30px/1.32 "Be Vietnam Pro",sans-serif;color:#B7C0CC;margin-top:8px}
+  .way-or{font:600 30px/1 "Be Vietnam Pro",sans-serif;color:#B7C0CC;margin:24px 0}
+  .phone{background:#05070B;border:2px solid rgba(255,255,255,0.16);padding:10px;border-radius:50px;box-shadow:0 24px 52px rgba(0,0,0,0.3);flex:none}
+  .phone-scr{border-radius:40px;overflow:hidden;background:#000}
+  .phone-scr img{width:100%;height:100%;display:block;object-fit:fill}
+  .cl-foot{position:absolute;left:64px;right:64px;bottom:54px;display:flex;align-items:center;justify-content:space-between;padding-top:26px;border-top:2px solid rgba(255,255,255,0.15)}
+  .cl-free{font:600 30px/1.2 "Be Vietnam Pro",sans-serif;color:#B7C0CC}
+  .badges{display:flex;gap:16px}
+
+  /* TikTok safe-zone box (left 64, width 880 -> right 944 < 960 rail; top 240, height 1240 -> bottom 1480 < 1500) */
+  .tt-box{position:absolute;left:64px;top:240px;width:880px;height:1240px;display:flex;flex-direction:column;justify-content:space-between}
+  .tt-hook{justify-content:flex-start;gap:28px}
+  .tt-hook-h{font-size:88px;line-height:1.02;margin:16px 0 0}
+  .tt-hook-phone{display:flex;justify-content:center;margin-top:16px}
+  .tt-photo{width:880px;height:620px;border-radius:24px;background-size:cover;background-position:center;flex:none}
+  .tt-credit{margin-top:8px}
+  .tt-title{font-size:84px;line-height:1.02;margin:16px 0 0}
+  .tt-sub{font:500 34px/1.32 "Be Vietnam Pro",sans-serif;color:#B7C0CC;margin:12px 0 0}
+  .tt-cta{font:500 32px/1.38 "Be Vietnam Pro",sans-serif;color:#F4F6FA;margin:16px 0 0}
+  .tt-cta b{font-weight:700}
+  .tt-vname{font-size:78px}
+  .tt-proof{padding-top:18px}
+  .tt-closer{justify-content:space-between}
+  .tt-cl-grid{display:flex;align-items:center;justify-content:space-between;gap:32px}
+  .tt-cl-copy{flex:1;min-width:0}
+  .tt-cl-h{font-size:74px;line-height:1.02;margin:0 0 28px}
+  .tt-cl-foot{display:flex;flex-direction:column;gap:16px;padding-top:20px;border-top:2px solid rgba(255,255,255,0.15)}
+  </style></head><body><div class="post">
+      <div class="tt-box tt-closer">
+        <div class="cl-brand"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8cmVjdCB4PSIyNCIgeT0iMjQiIHdpZHRoPSI0NjQiIGhlaWdodD0iNDY0IiByeD0iMTA4IiBmaWxsPSIjMmRkNGJmIi8+CiAgPHBhdGggZD0iTTEyMCAzMjIgQTEzNiAxMzYgMCAwIDEgMzkyIDMyMiBaIiBmaWxsPSIjMGEwZTE0Ii8+CiAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMTY4IiByPSIxOCIgZmlsbD0iIzBhMGUxNCIvPgogIDxyZWN0IHg9IjkyIiB5PSIzMzYiIHdpZHRoPSIzMjgiIGhlaWdodD0iMjQiIHJ4PSIxMiIgZmlsbD0iIzBhMGUxNCIvPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iMjQiIGZpbGw9IiMyZGQ0YmYiLz4KICA8cGF0aCBkPSJNMjU2IDI2NCBMMjQwIDMwNCBIMjcyIFoiIGZpbGw9IiMyZGQ0YmYiLz4KPC9zdmc+Cg==" alt="">BiteVault</div>
+        <div class="tt-cl-grid">
+          <div class="tt-cl-copy">
+            <h2 class="serif tt-cl-h">Save all five to your map</h2>
+            <div class="way-v url">bitevault.app/guides</div>
+            <div class="way-d">Open the BiteVault Collection straight to your map</div>
+            <div class="way-or">or</div>
+            <div class="way-v">Share this post directly<br>with BiteVault</div>
+          </div>
+          <div class="phone"><div class="phone-scr" style="width:260px;height:565px"><img src="file:///Users/scottmanson/.gemini/antigravity/brain/6b9331a9-15ac-4c5d-8720-23529b9e821e/scratch/job2_library/top-five/2027-01-16/five-on-map-dark.png" alt=""></div></div>
+        </div>
+        <div class="tt-cl-foot">
+          <div class="cl-free">Free to start, on iPhone and Android</div>
+          <div class="badges"><svg width="167.524" height="56" viewBox="0 0 119.66 40" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Download on the App Store">
+  <rect x="0.5" y="0.5" width="118.66" height="39" rx="8.5" fill="#000000" stroke="#A6A6A6" stroke-width="1"/>
+  <g fill="#FFFFFF">
+    <path d="M24.77 20.3c-.02-2.6 2.13-3.86 2.22-3.92-1.21-1.77-3.1-2.02-3.77-2.04-1.6-.17-3.13.94-3.94.94-.82 0-2.07-.92-3.41-.9-1.75.03-3.36 1.02-4.26 2.58-1.82 3.15-.46 7.8 1.29 10.35.86 1.25 1.87 2.65 3.2 2.6 1.29-.05 1.78-.83 3.34-.83 1.55 0 2 .83 3.35.8 1.38-.02 2.26-1.26 3.1-2.52.98-1.44 1.38-2.84 1.4-2.91-.03-.01-2.69-1.03-2.72-4.09z"/>
+    <path d="M22.18 12.65c.71-.86 1.19-2.05 1.06-3.24-1.02.04-2.27.68-3 1.53-.65.75-1.23 1.97-1.08 3.11 1.15.09 2.32-.58 3.02-1.4z"/>
+  </g>
+  <g fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="41" y="14.5" font-size="8.2" letter-spacing=".22">Download on the</text>
+    <text x="40.4" y="30.5" font-size="16.4" font-weight="500" letter-spacing="-.2">App Store</text>
+  </g>
+</svg><svg width="189.0118132383274" height="56" viewBox="0 0 180 53.33" style="display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Get it on Google Play">
+  <rect x="0.5" y="0.5" width="179" height="52.33" rx="9" fill="#000000" stroke="#A6A6A6" stroke-width="1"/>
+  <g transform="translate(12 10.5) scale(1.35)">
+    <path d="M4 2.8v18.4c0 .5.6.9 1 .6l10.6-9.2c.3-.2.3-.7 0-.9L5 2.2c-.4-.3-1 0-1 .6Z" fill="#34A853"/>
+    <path d="M15.6 11.7 5 2.2c.2-.1.5-.1.7 0l12 6.6-2.1 2.9Z" fill="#FBBC04" opacity="0.9"/>
+    <path d="m15.6 12.3 2.1 2.9-12 6.6c-.2.1-.5.1-.7 0l10.6-9.5Z" fill="#EA4335" opacity="0.9"/>
+    <path d="m17.7 8.8 3.3 1.8c.7.4.7 1.4 0 1.8l-3.3 1.8-2.4-2.7 2.4-2.7Z" fill="#4285F4"/>
+  </g>
+  <g fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="56" y="20" font-size="9.2" letter-spacing=".6">GET IT ON</text>
+    <text x="55.2" y="40.5" font-size="20.5" font-weight="500" letter-spacing="-.2">Google Play</text>
+  </g>
+</svg></div>
+        </div>
+      </div>
+    </div></body></html>
