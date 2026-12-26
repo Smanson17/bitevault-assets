@@ -19,19 +19,19 @@
       },
       {
         "path": "marketing/out/top-five/2027-02-27/03.png",
-        "sha256": "1107c0e0e40a8dcafdd553b983a8f5cea7bc1c46ae9990b1c85147ae2aad4065"
+        "sha256": "e9979a2b7d8ae60a964c05f9bedf25354e042c18be12330a7c68748455d71e09"
       },
       {
         "path": "marketing/out/top-five/2027-02-27/04.png",
-        "sha256": "d3956e95cbfb75dae5554836dea15fa215b66af1089890cfaa9e6e96f3a3c0ba"
+        "sha256": "fe29d2692aa6513889f34d5b4fd47c30cb801bb7c1ccc82532eb4db5593dfdc2"
       },
       {
         "path": "marketing/out/top-five/2027-02-27/05.png",
-        "sha256": "91b928dc8e4e51c099da83fb5db844fbb38fc5cc6b2b126dc4f6f35db3b63424"
+        "sha256": "f09b308886f41d985189b6f23c75b4e2e6a6bafd3e6991b90bc7ca7326d82c3b"
       },
       {
         "path": "marketing/out/top-five/2027-02-27/06.png",
-        "sha256": "cb41c42429ed88af7709d57667a5d22e18ffd9b79d8d46aed51de48cdeaa3bd2"
+        "sha256": "a4ff92b3f35e3c4b4c650740a9c9555c3b8b920592d8b7fe50f861b9837151f9"
       },
       {
         "path": "marketing/out/top-five/2027-02-27/07.png",
@@ -42,15 +42,15 @@
     "alt": [
       "Cover: Top 5 wine bars in Melbourne. Not our picks. Curated from 11 Melbourne food guides. Find the list at bitevault.app/guides or share this post directly with BiteVault. Photo from @citywineshop: Six bottles of sparkling, white, rose and red wine lined up on a marble bistro table inside City Wine Shop.",
       "Number 1 of five: City Wine Shop, Melbourne CBD, Clear number one across Melbourne's food guides, ahead by 1 guide. Photo from @citywineshop: Selection of red, amber and white wine bottles gathered on a table beside red banquettes at City Wine Shop.",
-      "Number 2 of five: Embla, Melbourne CBD, Consistent pick across 9 food publications we counted. Photo from @embla_melbourne: Poured glass of chilled white wine beside a wood-fired dish on a dark timber table at Embla.",
-      "Number 3 of five: Bar Liberty, Fitzroy, Tied across 8 food publications in the guides we counted. Photo from @bar.liberty: Poured stemmed glass of chilled golden wine resting on a round stone table in moody light at Bar Liberty.",
-      "Number 4 of five: Kirk's Wine Bar, Melbourne CBD, Tied across 8 food publications in the guides we counted. Photo from @kirkswinebar: Handmade pasta plated beside a poured glass of white wine and wine bottle on a dark table at Kirk's Wine Bar.",
-      "Number 5 of five: Bijou Bottle Store, Melbourne CBD, Backed by 7 publishers, finishing in a 7-way tie across the city's guides. Photo from @bijou_bottle_store: Backlit timber shelves lined with bottles of wine and spirits inside Bijou Bottle Store.",
+      "Number 2 of five: Embla, Melbourne CBD, Named in 9 of 11 guides across 9 publications. Photo from @embla_melbourne: Poured glass of chilled white wine beside a wood-fired dish on a dark timber table at Embla.",
+      "Number 3 of five: Bar Liberty, Fitzroy, Named in 8 of 11 guides, tied with one other spot. Photo from @bar.liberty: Poured stemmed glass of chilled golden wine resting on a round stone table in moody light at Bar Liberty.",
+      "Number 4 of five: Kirk's Wine Bar, Melbourne CBD, Named in 8 of 11 guides, tied with one other spot. Photo from @kirkswinebar: Handmade pasta plated beside a poured glass of white wine and wine bottle on a dark table at Kirk's Wine Bar.",
+      "Number 5 of five: Bijou Bottle Store, Melbourne CBD, Named in 7 of 11 guides, one of seven tied on 7. Photo from @bijou_bottle_store: Backlit timber shelves lined with bottles of wine and spirits inside Bijou Bottle Store.",
       "Closer: Save all five to your map at bitevault.app/guides or share this post directly with BiteVault, with a phone showing the five Melbourne wine bars on the BiteVault light map."
     ],
     "story": {
       "path": "marketing/out/top-five/2027-02-27/reel.mp4",
-      "sha256": "e08d23006c39427338db9cb286ce7965867233896eb4bd772edd87bf5725b7aa",
+      "sha256": "f27cc7acd343474bb3af8f0d17d66c71410499f3af318223144d271493fadfd9",
       "reviewed": "",
       "review": ""
     }
@@ -65,7 +65,7 @@
     "media": [
       {
         "path": "marketing/out/top-five/2027-02-27/bitevault-top5-wine-2027-02-27-tt30-9x16.mp4",
-        "sha256": "71174bd2eeb9ebefc91f14968109b02b8c92103be3e5ce5b614506b4b93790b6"
+        "sha256": "db2ab5d849ad3a74cb3bc5247c6e8e2d83a3549100d111f13bff989ca0408ba0"
       }
     ],
     "cover": {
