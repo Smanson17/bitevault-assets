@@ -26,6 +26,48 @@
       "pins": 6,
       "tilesChecked": "2026-12-26",
       "captured": "2026-12-26"
+    },
+    "follow-tonkatsu-tokyo-film-page-before.png": {
+      "width": 1206,
+      "height": 2622,
+      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/shared/d02c99e67e54d53900e57d6afda7f457",
+      "state": "signed in, not yet following, light mode, Large text, BiteVault CC0 tonkatsu cover hero, no Google venue photos",
+      "captured": "2026-12-26"
+    },
+    "follow-tonkatsu-tokyo-film-page-after.png": {
+      "width": 1206,
+      "height": 2622,
+      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/shared/d02c99e67e54d53900e57d6afda7f457",
+      "state": "signed in, immediately after tapping Follow; shows Added 6 items. and Open collection button",
+      "captured": "2026-12-26"
+    },
+    "follow-tonkatsu-tokyo-film-list.png": {
+      "width": 1206,
+      "height": 2622,
+      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/collections?type=place",
+      "state": "Place collections after following; 6 best tonkatsu in Tokyo (6 items · by BiteVault) beside user collections; Date night ideas omitted",
+      "captured": "2026-12-26"
+    },
+    "follow-tonkatsu-tokyo-film-map.png": {
+      "width": 1206,
+      "height": 2622,
+      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/map",
+      "state": "Tokyo map filtered to tonkatsu after following; 6 individual red teardrop restaurant pins, 0 clusters, Open now chip 100% off-screen (right=0), uniform CARTO tiles",
+      "pins": 6,
+      "tilesChecked": "2026-12-26",
+      "captured": "2026-12-26"
     }
   }
 }
