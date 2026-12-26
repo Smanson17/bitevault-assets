@@ -1,0 +1,76 @@
+{
+  "status": "draft",
+  "instagram": {
+    "date": "2027-02-27",
+    "slot": "carousel",
+    "id": "list-2027-02-27",
+    "type": "list",
+    "list": "2027-02-27",
+    "reviewed": "",
+    "review": "",
+    "media": [
+      {
+        "path": "marketing/out/top-five/2027-02-27/01.png",
+        "sha256": "8564315e17ea9ba2b2a78fda9038b7f2227064cc2914fb31b0a7dcbd878bcab0"
+      },
+      {
+        "path": "marketing/out/top-five/2027-02-27/02.png",
+        "sha256": "185b5502b7931927eb7ca04be8ed8c033a50efc5b644456d73101bbccc3ea7d8"
+      },
+      {
+        "path": "marketing/out/top-five/2027-02-27/03.png",
+        "sha256": "1107c0e0e40a8dcafdd553b983a8f5cea7bc1c46ae9990b1c85147ae2aad4065"
+      },
+      {
+        "path": "marketing/out/top-five/2027-02-27/04.png",
+        "sha256": "d3956e95cbfb75dae5554836dea15fa215b66af1089890cfaa9e6e96f3a3c0ba"
+      },
+      {
+        "path": "marketing/out/top-five/2027-02-27/05.png",
+        "sha256": "91b928dc8e4e51c099da83fb5db844fbb38fc5cc6b2b126dc4f6f35db3b63424"
+      },
+      {
+        "path": "marketing/out/top-five/2027-02-27/06.png",
+        "sha256": "cb41c42429ed88af7709d57667a5d22e18ffd9b79d8d46aed51de48cdeaa3bd2"
+      },
+      {
+        "path": "marketing/out/top-five/2027-02-27/07.png",
+        "sha256": "19d5da92554294c37f301ed025e5a1170782d119de3a41516bec10b6fe8d4abd"
+      }
+    ],
+    "caption": "The top five wine bars in Melbourne, the ones the food guides name most.\n\nSend this to whoever you're having a drink with this week.\n\n1. City Wine Shop, Melbourne CBD\n2. Embla, Melbourne CBD\n3. Bar Liberty, Fitzroy\n4. Kirk's Wine Bar, Melbourne CBD\n5. Bijou Bottle Store, Melbourne CBD\n\nGive them a follow and tell them we sent you: @citywineshop, @embla_melbourne, @bar.liberty, @kirkswinebar, @bijou_bottle_store.\n\nNot our picks. Curated from 11 Melbourne food guides. Share this post directly with BiteVault and all five land on your map.\n\nFull guide and BiteVault Collection: bitevault.app/guides/melbourne/wine-bars\n\nFollow @bitevaultapp for more curated city food guides.\n\nFree on iPhone and Android, and at bitevault.app (link in bio).\n\n#bitevault #winebar #wine #melbournebars #wheretodrink",
+    "alt": [
+      "Cover: Top 5 wine bars in Melbourne. Not our picks. Curated from 11 Melbourne food guides. Find the list at bitevault.app/guides or share this post directly with BiteVault. Photo from @citywineshop: Six bottles of sparkling, white, rose and red wine lined up on a marble bistro table inside City Wine Shop.",
+      "Number 1 of five: City Wine Shop, Melbourne CBD, Clear number one across Melbourne's food guides, ahead by 1 guide. Photo from @citywineshop: Selection of red, amber and white wine bottles gathered on a table beside red banquettes at City Wine Shop.",
+      "Number 2 of five: Embla, Melbourne CBD, Consistent pick across 9 food publications we counted. Photo from @embla_melbourne: Poured glass of chilled white wine beside a wood-fired dish on a dark timber table at Embla.",
+      "Number 3 of five: Bar Liberty, Fitzroy, Tied across 8 food publications in the guides we counted. Photo from @bar.liberty: Poured stemmed glass of chilled golden wine resting on a round stone table in moody light at Bar Liberty.",
+      "Number 4 of five: Kirk's Wine Bar, Melbourne CBD, Tied across 8 food publications in the guides we counted. Photo from @kirkswinebar: Handmade pasta plated beside a poured glass of white wine and wine bottle on a dark table at Kirk's Wine Bar.",
+      "Number 5 of five: Bijou Bottle Store, Melbourne CBD, Backed by 7 publishers, finishing in a 7-way tie across the city's guides. Photo from @bijou_bottle_store: Backlit timber shelves lined with bottles of wine and spirits inside Bijou Bottle Store.",
+      "Closer: Save all five to your map at bitevault.app/guides or share this post directly with BiteVault, with a phone showing the five Melbourne wine bars on the BiteVault light map."
+    ],
+    "story": {
+      "path": "marketing/out/top-five/2027-02-27/reel.mp4",
+      "sha256": "e08d23006c39427338db9cb286ce7965867233896eb4bd772edd87bf5725b7aa",
+      "reviewed": "",
+      "review": ""
+    }
+  },
+  "tiktok": {
+    "date": "2027-02-27",
+    "id": "list-2027-02-27",
+    "type": "list",
+    "list": "2027-02-27",
+    "reviewed": "",
+    "review": "",
+    "media": [
+      {
+        "path": "marketing/out/top-five/2027-02-27/bitevault-top5-wine-2027-02-27-tt30-9x16.mp4",
+        "sha256": "71174bd2eeb9ebefc91f14968109b02b8c92103be3e5ce5b614506b4b93790b6"
+      }
+    ],
+    "cover": {
+      "t": 1
+    },
+    "caption": "The top five wine bars in Melbourne, the ones the food guides name most.\n\nSend this to whoever you're having a drink with this week.\n\n1. City Wine Shop, Melbourne CBD\n2. Embla, Melbourne CBD\n3. Bar Liberty, Fitzroy\n4. Kirk's Wine Bar, Melbourne CBD\n5. Bijou Bottle Store, Melbourne CBD\n\nNot our picks. Curated from 11 Melbourne food guides. Share this post directly with BiteVault and all five land on your map.\n\nFree on iPhone and Android, and at bitevault.app.\n\n#bitevault #winebar #wine #melbournebars #wheretodrink"
+  }
+}
