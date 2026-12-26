@@ -68,6 +68,80 @@
       "pins": 6,
       "tilesChecked": "2026-12-26",
       "captured": "2026-12-26"
+    },
+    "follow-tacos-new-york-page.png": {
+      "width": 1320,
+      "height": 2868,
+      "device": "iPhone 18 Pro Max simulator (1320x2868, light mode, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/shared/f2365e39493cb963e501f597c6b199c6",
+      "state": "signed in, not yet following, light mode, BiteVault CC0 tacos cover hero, no Google venue photos",
+      "captured": "2026-12-26"
+    },
+    "follow-tacos-new-york-list.png": {
+      "width": 1320,
+      "height": 2868,
+      "device": "iPhone 18 Pro Max simulator (1320x2868, light mode, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/collections?type=place",
+      "state": "after following; shows 8 best tacos in New York (8 items · by BiteVault) among demo Place collections; Date night ideas omitted",
+      "captured": "2026-12-26"
+    },
+    "follow-tacos-new-york-map.png": {
+      "width": 1206,
+      "height": 2622,
+      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/map",
+      "state": "New York map filtered to tacos after following; 8 real venues (3 individual red teardrop pins + 1 teal cluster of 5), Open now chip scrolled off left edge, uniform CARTO tiles",
+      "pins": 8,
+      "tilesChecked": "2026-12-26",
+      "captured": "2026-12-26"
+    },
+    "follow-tacos-new-york-film-page-before.png": {
+      "width": 1206,
+      "height": 2622,
+      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/shared/f2365e39493cb963e501f597c6b199c6",
+      "state": "signed in, not yet following, light mode, Large text, BiteVault CC0 tacos cover hero, no Google venue photos",
+      "captured": "2026-12-26"
+    },
+    "follow-tacos-new-york-film-page-after.png": {
+      "width": 1206,
+      "height": 2622,
+      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/shared/f2365e39493cb963e501f597c6b199c6",
+      "state": "signed in, immediately after tapping Follow; shows Added 8 items. and Open collection button",
+      "captured": "2026-12-26"
+    },
+    "follow-tacos-new-york-film-list.png": {
+      "width": 1206,
+      "height": 2622,
+      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/collections?type=place",
+      "state": "Place collections after following; 8 best tacos in New York (8 items · by BiteVault) beside user collections; Date night ideas omitted",
+      "captured": "2026-12-26"
+    },
+    "follow-tacos-new-york-film-map.png": {
+      "width": 1206,
+      "height": 2622,
+      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/map",
+      "state": "New York map filtered to tacos after following; 8 real venues (3 individual red teardrop pins + 1 teal cluster of 5), Open now chip scrolled off left edge, uniform CARTO tiles",
+      "pins": 8,
+      "tilesChecked": "2026-12-26",
+      "captured": "2026-12-26"
     }
   }
 }

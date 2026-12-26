@@ -1,0 +1,67 @@
+{
+  "page_before": {
+    "vw": 402,
+    "vh": 874,
+    "dpr": 3,
+    "followBtn": {
+      "x": 201,
+      "y": 493,
+      "top": 465,
+      "bottom": 521,
+      "w": 368,
+      "h": 55
+    },
+    "cardsTop": 849
+  },
+  "page_after": {
+    "openBtn": {
+      "x": 116,
+      "y": 422,
+      "top": 399,
+      "bottom": 446,
+      "w": 162,
+      "h": 47
+    },
+    "cardsTop": 747
+  },
+  "map": {
+    "openNowRect": {
+      "left": -108,
+      "right": 1
+    },
+    "pinCount": 3,
+    "clusterCount": 1,
+    "tiles": 12,
+    "loadedTiles": 12,
+    "markers": [
+      {
+        "x": 113,
+        "y": 618,
+        "aria": "Tacos El Bronco",
+        "txt": "",
+        "isCluster": false
+      },
+      {
+        "x": 151,
+        "y": 484,
+        "aria": "",
+        "txt": "5",
+        "isCluster": true
+      },
+      {
+        "x": 289,
+        "y": 431,
+        "aria": "Birria-Landia",
+        "txt": "",
+        "isCluster": false
+      },
+      {
+        "x": 216,
+        "y": 335,
+        "aria": "Taco Mix",
+        "txt": "",
+        "isCluster": false
+      }
+    ]
+  }
+}

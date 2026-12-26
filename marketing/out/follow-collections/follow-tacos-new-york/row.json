@@ -1,0 +1,57 @@
+{
+  "date": "2027-01-14",
+  "slot": "carousel",
+  "id": "follow-tacos-new-york",
+  "type": "carousel",
+  "reviewed": null,
+  "review": null,
+  "critic": null,
+  "feature": "follow-collection",
+  "media": [
+    {
+      "path": "marketing/out/follow-collections/follow-tacos-new-york/01.png",
+      "sha256": "22ac773497b5dd84ef3cdf1ca4a981da999ac90f5a831d8484e7622a82e74cf0"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-tacos-new-york/02.png",
+      "sha256": "d4ef6293338915a78e34e3e92e786649b77b74279ee85c9f93dac8429f2a6027"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-tacos-new-york/03.png",
+      "sha256": "264a349f9f4738f297299bdc6f6fc80142537d79877b4b775810e2aa80845a02"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-tacos-new-york/04.png",
+      "sha256": "ee38dbf2f66d0d400649274830071141cedb114d1e1f1f553efbd006d3849a22"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-tacos-new-york/05.png",
+      "sha256": "8da194c6f3d397e8c93d63730353a2db9af8831a2576d3aceee80ead35ae9b30"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-tacos-new-york/06.png",
+      "sha256": "31ba9fedb1bce132739141838a78ae1a18c2cb1c457eccc06102a3d739cd5ab3"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-tacos-new-york/07.png",
+      "sha256": "ecce7537a879d3828e900cc14ccc12eaa582c7703a117be7208b95260d295a42"
+    }
+  ],
+  "caption": "Eight places for tacos in New York, already in one collection you can follow for free.\n\nSend this to whoever is flying to New York next.\n\nWe counted 9 New York food guides and kept the eight places they name most, so these are not our own picks. Follow the collection and all eight are added to your Vault. You are told when we add or remove one.\n\n1. Los Tacos No. 1, Chelsea\n2. Tacos El Bronco, Sunset Park\n3. Taqueria Ramirez, Greenpoint\n4. Birria-Landia, Jackson Heights\n5. Carnitas Ramirez, East Village\n6. Cosme, Flatiron\n7. Empellon Al Pastor, East Village\n8. Taco Mix, East Harlem\n\nTo follow it, open bitevault.app/guides/new-york/tacos, tap Save all 8, then follow it with a free account.\n\nFree on iPhone and Android, and at bitevault.app (link in bio).\n\n#bitevault #tacos #mexicanfood #newyorkfood #foodtravel",
+  "alt": [
+    "01.png: Dark pine green card with cream and vermilion headline 'Follow this New York taco collection', the line '8 places from 9 food guides, not our picks' beside the BiteVault icon and name, and a photo: two soft street tacos topped with braised meat, corn, diced tomato, shredded cheese and greens on a white plate.",
+    "02.png: Dark pine green card with cream and vermilion headline 'Named most by 9 food guides' over a list with vermilion count bars: Los Tacos No. 1, Chelsea, 9 of 9 guides; Tacos El Bronco, Sunset Park, 6 of 9 guides; Taqueria Ramirez, Greenpoint, 5 of 9 guides; Birria-Landia, Jackson Heights, 4 of 9 guides.",
+    "03.png: Dark pine green card with cream and vermilion headline 'And four more they name' over a list with vermilion count bars: Carnitas Ramirez, East Village, 4 of 9 guides; Cosme, Flatiron, 4 of 9 guides; Empellon Al Pastor, East Village, 4 of 9 guides; Taco Mix, East Harlem, 4 of 9 guides.",
+    "04.png: Dark pine green card with cream and vermilion headline 'See all 8 on one map' beside a light-mode phone screen showing BiteVault's map of New York with three red pins and a teal cluster of five.",
+    "05.png: Dark pine green card with cream and vermilion headline 'Tap Follow to add all 8' over a light-mode crop of BiteVault's Follow this collection panel with a teal Follow button.",
+    "06.png: Dark pine green card with cream and vermilion headline 'It sits with your own collections' over a light-mode crop of BiteVault's Place collections list, with 8 best tacos in New York, 8 items, by BiteVault, among them.",
+    "07.png: Dark pine green closing card with the BiteVault icon and name, cream and vermilion headline '46 food collections, free to follow', bitevault.app/guides, 'Available now on iPhone, Android and the web', and the App Store and Google Play badges."
+  ],
+  "story": {
+    "path": "marketing/out/follow-collections/follow-tacos-new-york/reel.mp4",
+    "sha256": "1c610bdcaa117ce58b15d38f6e0cc4f881b54051e93a4902a2a1447b6ecc1134",
+    "reviewed": null,
+    "review": null,
+    "critic": null
+  }
+}
