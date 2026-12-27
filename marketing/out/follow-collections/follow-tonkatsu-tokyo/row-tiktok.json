@@ -2,13 +2,17 @@
   "date": "2027-01-15",
   "id": "follow-tonkatsu-tokyo-tt",
   "type": "short",
+  "format": {
+    "code": "S",
+    "name": "Short"
+  },
   "reviewed": null,
   "review": null,
   "critic": null,
   "media": [
     {
       "path": "marketing/out/follow-collections/follow-tonkatsu-tokyo/bitevault-follow-tonkatsu-tokyo-tt30-9x16.mp4",
-      "sha256": "7a87c7b4ddff17eb632c51d125483c41a79140a956f361c74123a51a641e5a60"
+      "sha256": "fda398d0fd7910a35bfe944afa158a79346ad5cd8c707567b5b919b1cd7a2988"
     }
   ],
   "cover": {
