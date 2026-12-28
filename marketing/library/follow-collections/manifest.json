@@ -193,6 +193,25 @@
       "pins": 7,
       "tilesChecked": "2026-12-28",
       "captured": "2026-12-28"
+    },
+    "ny-cinema": {
+      "type": "recordings",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "captured": "2026-12-28",
+      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
+      "clips": [
+        "ny-cinema/raw/follow.mov",
+        "ny-cinema/raw/list.mov",
+        "ny-cinema/raw/map.mov"
+      ],
+      "crops": [
+        "ny-cinema/crops/open-box.png",
+        "ny-cinema/crops/list-row.png"
+      ],
+      "state": "Unedited app DOM (Open now scrolled off left edge naturally, right=1), Queensboro Tacos excluded, Empellón Al Pastor spelled with accent, real + Follow tap without follow-btn pop-out, real map + zoom taps (z9 -> z10 -> z11) ending with 3 red pins + green circle 5 inside viewport, BT.709 -> sRGB 4:4:4 extraction",
+      "pins": 8,
+      "tilesChecked": "2026-12-28"
     }
   }
 }
