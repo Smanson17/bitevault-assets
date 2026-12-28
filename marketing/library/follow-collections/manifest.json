@@ -142,6 +142,25 @@
       "pins": 8,
       "tilesChecked": "2026-12-26",
       "captured": "2026-12-26"
+    },
+    "tokyo-cinema": {
+      "type": "recordings",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "captured": "2026-12-28",
+      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
+      "clips": [
+        "tokyo-cinema/raw/follow.mov",
+        "tokyo-cinema/raw/list.mov",
+        "tokyo-cinema/raw/map.mov"
+      ],
+      "crops": [
+        "tokyo-cinema/crops/open-box.png",
+        "tokyo-cinema/crops/list-row.png"
+      ],
+      "state": "Unedited app DOM (Open now scrolled off left edge naturally, right=0), real + Follow tap without follow-btn pop-out, real map + zoom taps (z9 -> z10 -> z11) ending with all 6 Tokyo red pins cleanly separated inside viewport, BT.709 -> sRGB 4:4:4 extraction matching simctl PNG stills",
+      "pins": 6,
+      "tilesChecked": "2026-12-28"
     }
   }
 }

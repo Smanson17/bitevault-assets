@@ -1,0 +1,152 @@
+{
+  "build": "v31.1.10",
+  "commit": "47c5899",
+  "captured": "2026-12-28",
+  "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
+  "vw": 402,
+  "vh": 874,
+  "dpr": 3,
+  "follow": {
+    "vw": 402,
+    "vh": 874,
+    "followBtn": {
+      "x": 201,
+      "y": 493,
+      "left": 17,
+      "top": 465,
+      "right": 385,
+      "bottom": 521,
+      "w": 368,
+      "h": 55
+    },
+    "mapBox": {
+      "x": 201,
+      "y": 721,
+      "left": 18,
+      "top": 620,
+      "right": 384,
+      "bottom": 822,
+      "w": 366,
+      "h": 202
+    },
+    "cardsTop": 849
+  },
+  "after": {
+    "openBtn": {
+      "x": 116,
+      "y": 422,
+      "left": 35,
+      "top": 399,
+      "right": 197,
+      "bottom": 446,
+      "w": 162,
+      "h": 47
+    },
+    "addedBox": {
+      "x": 201,
+      "y": 405,
+      "left": 17,
+      "top": 347,
+      "right": 385,
+      "bottom": 464,
+      "w": 368,
+      "h": 117
+    },
+    "mapBox": {
+      "x": 201,
+      "y": 619,
+      "left": 18,
+      "top": 518,
+      "right": 384,
+      "bottom": 720,
+      "w": 366,
+      "h": 202
+    },
+    "cardsTop": 747
+  },
+  "list": {
+    "tonkatsuRow": {
+      "x": 201,
+      "y": 502,
+      "left": 34,
+      "top": 465,
+      "right": 368,
+      "bottom": 539,
+      "w": 334,
+      "h": 74
+    },
+    "placesTab": {
+      "x": 297,
+      "y": 815,
+      "left": 201,
+      "top": 790,
+      "right": 394,
+      "bottom": 840,
+      "w": 193,
+      "h": 50
+    }
+  },
+  "map": {
+    "hasOpenNowInDom": true,
+    "openNowRect": {
+      "x": -55,
+      "y": 232,
+      "left": -110,
+      "top": 210,
+      "right": 0,
+      "bottom": 254
+    },
+    "zoomInBtn": {
+      "x": 37,
+      "y": 305,
+      "left": 13,
+      "top": 281,
+      "right": 61,
+      "bottom": 329
+    },
+    "pinCount": 6,
+    "markers": [
+      {
+        "x": 228,
+        "y": 618,
+        "aria": "Tonkatsu Aoki",
+        "txt": ""
+      },
+      {
+        "x": 114,
+        "y": 373,
+        "aria": "Tonkatsu Narikura",
+        "txt": ""
+      },
+      {
+        "x": 213,
+        "y": 341,
+        "aria": "Tonta",
+        "txt": ""
+      },
+      {
+        "x": 304,
+        "y": 370,
+        "aria": "Tonkatsu Marugo",
+        "txt": ""
+      },
+      {
+        "x": 235,
+        "y": 438,
+        "aria": "Tonkatsu Butagumi",
+        "txt": ""
+      },
+      {
+        "x": 220,
+        "y": 426,
+        "aria": "Maisen Aoyama",
+        "txt": ""
+      }
+    ]
+  },
+  "counts": {
+    "follow": 106,
+    "list": 2,
+    "map": 82
+  }
+}
