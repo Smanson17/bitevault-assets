@@ -212,6 +212,38 @@
       "state": "Unedited app DOM (Open now scrolled off left edge naturally, right=1), Queensboro Tacos excluded, Empellón Al Pastor spelled with accent, real + Follow tap without follow-btn pop-out, real map + zoom taps (z9 -> z10 -> z11) ending with 3 red pins + green circle 5 inside viewport, BT.709 -> sRGB 4:4:4 extraction",
       "pins": 8,
       "tilesChecked": "2026-12-28"
+    },
+    "follow-udon-tokyo-page.png": {
+      "width": 1320,
+      "height": 2868,
+      "device": "iPhone 18 Pro Max simulator (1320x2868, light mode, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/shared/e69632e2e8d425eecd8a80aec338e349",
+      "state": "signed in, not yet following, light mode, BiteVault CC0 udon cover hero, no Google venue photos",
+      "captured": "2026-12-28"
+    },
+    "follow-udon-tokyo-list.png": {
+      "width": 1320,
+      "height": 2868,
+      "device": "iPhone 18 Pro Max simulator (1320x2868, light mode, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/collections?type=place",
+      "state": "after following; shows 6 best udon in Tokyo (6 items · by BiteVault) among demo Place collections; Date night ideas omitted",
+      "captured": "2026-12-28"
+    },
+    "follow-udon-tokyo-map.png": {
+      "width": 1206,
+      "height": 2622,
+      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/map",
+      "state": "Tokyo map filtered to udon after following; 6 real open udon spots (1 red restaurant pin in Akabane + 2 green clusters of 3 and 2 in central Tokyo), Open now scrolled 100% off left edge naturally (right=0), uniform CARTO tiles",
+      "pins": 6,
+      "tilesChecked": "2026-12-28",
+      "captured": "2026-12-28"
     }
   }
 }

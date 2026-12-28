@@ -1,0 +1,57 @@
+{
+  "date": "2027-01-28",
+  "slot": "carousel",
+  "id": "follow-udon-tokyo",
+  "type": "carousel",
+  "reviewed": null,
+  "review": null,
+  "critic": null,
+  "feature": "follow-collection",
+  "media": [
+    {
+      "path": "marketing/out/follow-collections/follow-udon-tokyo/01.png",
+      "sha256": "40e40846285ad408b4a2e2440d91ffd0547685d43fc761f82ba934688c194fd9"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-udon-tokyo/02.png",
+      "sha256": "92de76bb592395e3976990852258c5cd58bb2538a90832f75dce94d67a9f6f15"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-udon-tokyo/03.png",
+      "sha256": "5599a28963d14fcbd76b2c594ce11e279bd371782727809771165f4238fbfbfb"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-udon-tokyo/04.png",
+      "sha256": "586762afc8e63173fe6c26a113a0ccbea33e5db785f2278561549e115467aad6"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-udon-tokyo/05.png",
+      "sha256": "b86645ab4459820e64deef7fc0ed9af0518971962344e9c044e78008920bf81a"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-udon-tokyo/06.png",
+      "sha256": "fab088237a3bcb05ad91ce569d799fda8d43fa75c35ed36e07d272f496582890"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-udon-tokyo/07.png",
+      "sha256": "9e1cd87544a367a27d8197b155f29e4ecff704b7a0599e4271d41cd325970d59"
+    }
+  ],
+  "caption": "Six Tokyo udon restaurants, already in one collection you can follow for free.\n\nSend this to the friend with a Tokyo trip booked.\n\nWe counted 8 Tokyo food guides and kept the six places they name most, so these are not our own picks. Follow the collection and all six are added to your Vault. You are told when we add or remove one.\n\n1. Udon Maruka, Jimbocho\n2. Udon Shin, Yoyogi\n3. TsuruTonTan, Roppongi\n4. Godaime Hanayama Udon, Ginza\n5. Taniya, Ningyocho\n6. Udon Sumita, Akabane\n\nTo follow it, open bitevault.app/guides/tokyo/udon, tap Save all 6, then follow it with a free account.\n\nFree on iPhone and Android, and at bitevault.app (link in bio).\n\n#bitevault #udon #japanesefood #tokyofood #foodtravel",
+  "alt": [
+    "01.png: Dark pine green card with cream and vermilion headline 'Follow this Tokyo udon collection', the line '6 places from 8 food guides, not our picks' beside the BiteVault icon and name, and a photo: bowl of hot dashi dipping broth with sliced green onions beside glossy handmade udon noodles and tempura.",
+    "02.png: Dark pine green card with cream and vermilion headline 'Named most by 8 food guides' over a list with vermilion count bars: Udon Maruka, Jimbocho, 7 of 8 guides; Udon Shin, Yoyogi, 5 of 8 guides; TsuruTonTan, Roppongi, 4 of 8 guides.",
+    "03.png: Dark pine green card with cream and vermilion headline 'And three more they name' over a list with vermilion count bars: Godaime Hanayama Udon, Ginza, 3 of 8 guides; Taniya, Ningyocho, 3 of 8 guides; Udon Sumita, Akabane, 2 of 8 guides.",
+    "04.png: Dark pine green card with cream and vermilion headline 'See all 6 on one map' and the line '1 pin in Akabane, plus 5 places in green circles of 3 and 2' beside a light-mode phone screen showing BiteVault's map of Tokyo with one red restaurant pin and two green circles marked 3 and 2.",
+    "05.png: Dark pine green card with cream and vermilion headline 'Tap Follow to add all 6' over a light-mode crop of BiteVault's Follow this collection panel with a teal Follow button.",
+    "06.png: Dark pine green card with cream and vermilion headline 'It sits with your own collections' over a light-mode crop of BiteVault's Place collections list, with 6 best udon in Tokyo, 6 items, by BiteVault, among them.",
+    "07.png: Dark pine green closing card with the BiteVault icon and name, cream and vermilion headline '50 food collections, free to follow', bitevault.app/guides, 'Available now on iPhone, Android and the web', and the App Store and Google Play badges."
+  ],
+  "story": {
+    "path": "marketing/out/follow-collections/follow-udon-tokyo/reel.mp4",
+    "sha256": "dbc0c8422bb6c30633b188fe8258352ee0b7f1801e97c4446be86d1def161228",
+    "reviewed": null,
+    "review": null,
+    "critic": null
+  }
+}
