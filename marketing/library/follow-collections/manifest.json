@@ -161,6 +161,38 @@
       "state": "Unedited app DOM (Open now scrolled off left edge naturally, right=0), real + Follow tap without follow-btn pop-out, real map + zoom taps (z9 -> z10 -> z11) ending with all 6 Tokyo red pins cleanly separated inside viewport, BT.709 -> sRGB 4:4:4 extraction matching simctl PNG stills",
       "pins": 6,
       "tilesChecked": "2026-12-28"
+    },
+    "follow-bakeries-sydney-page.png": {
+      "width": 1320,
+      "height": 2868,
+      "device": "iPhone 18 Pro Max simulator (1320x2868, light mode, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/shared/3127018797e6274085af462b4133cbf7",
+      "state": "signed in, not yet following, light mode, BiteVault CC0 croissants cover hero, no Google venue photos",
+      "captured": "2026-12-28"
+    },
+    "follow-bakeries-sydney-list.png": {
+      "width": 1320,
+      "height": 2868,
+      "device": "iPhone 18 Pro Max simulator (1320x2868, light mode, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/collections?type=place",
+      "state": "after following; shows 7 best bakeries in Sydney (7 items · by BiteVault) among demo Place collections; Date night ideas omitted",
+      "captured": "2026-12-28"
+    },
+    "follow-bakeries-sydney-map.png": {
+      "width": 1206,
+      "height": 2622,
+      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
+      "build": "v31.1.10",
+      "commit": "47c5899",
+      "route": "/map",
+      "state": "Sydney map filtered to bakery after following and zoomed +1; 7 real open bakeries (1 orange bakery pin in Bronte + 2 separated green clusters of 3 across Surry Hills, Darlinghurst and Woolloomooloo), Open now scrolled off left edge naturally, uniform CARTO tiles",
+      "pins": 7,
+      "tilesChecked": "2026-12-28",
+      "captured": "2026-12-28"
     }
   }
 }

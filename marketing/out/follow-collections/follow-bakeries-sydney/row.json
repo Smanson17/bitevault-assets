@@ -1,0 +1,57 @@
+{
+  "date": "2027-01-21",
+  "slot": "carousel",
+  "id": "follow-bakeries-sydney",
+  "type": "carousel",
+  "reviewed": null,
+  "review": null,
+  "critic": null,
+  "feature": "follow-collection",
+  "media": [
+    {
+      "path": "marketing/out/follow-collections/follow-bakeries-sydney/01.png",
+      "sha256": "dfafae084b46266d11d39ceabd6393e87246cd4316b5883c634642f6a32fbca6"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-bakeries-sydney/02.png",
+      "sha256": "2993bcaa52237d9cefca694cf9260299192b6f25d423ff7227e1f1a695966ad0"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-bakeries-sydney/03.png",
+      "sha256": "6ba6ff67736ced0842e94b4bc5152847c91e261fe85533b0c4a0d546ae3c0ee4"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-bakeries-sydney/04.png",
+      "sha256": "1c2cd47afd91bc4d010422a3d7159c58f3c2faca1171b68ba728251e1b494443"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-bakeries-sydney/05.png",
+      "sha256": "7c657d41aa6f69821310bfde06df20512fd0177c7ff25f853a929bbc47b87066"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-bakeries-sydney/06.png",
+      "sha256": "e4ff5db2e9377c49649c6c1feb60dd9a325381714ae74861662e915afa57e2d7"
+    },
+    {
+      "path": "marketing/out/follow-collections/follow-bakeries-sydney/07.png",
+      "sha256": "2a86900e80ee61aa2b74dfc3236ef36b361edb82362635998a55d47515485f78"
+    }
+  ],
+  "caption": "Seven Sydney bakeries, already in one collection you can follow for free.\n\nSend this to the friend who picks the bakery.\n\nWe counted 9 Sydney food guides and kept the seven places they name most, so these are not our own picks. Follow the collection and all seven are added to your Vault. You are told when we add or remove one.\n\n1. A.P Bakery, Surry Hills\n2. Bourke Street Bakery, Surry Hills\n3. Flour and Stone, Woolloomooloo\n4. Humble Bakery, Surry Hills\n5. Iggy's Bread, Bronte\n6. Lode Pies & Pastries, Surry Hills\n7. Shadow Baking, Darlinghurst\n\nTo follow it, open bitevault.app/guides/sydney/bakeries, tap Save all 7, then follow it with a free account.\n\nFree on iPhone and Android, and at bitevault.app (link in bio).\n\n#bitevault #bakery #croissants #sydneyfood #weekendplans",
+  "alt": [
+    "01.png: Deep oxblood red card with cream and golden yellow headline 'Follow this Sydney bakery collection', the line '7 places from 9 food guides, not our picks' beside the BiteVault icon and name, and a photo: golden flaky butter croissants piled in a linen-lined bakery basket.",
+    "02.png: Deep oxblood red card with cream and golden yellow headline 'Named most by 9 food guides' over a list with golden yellow count bars: A.P Bakery, Surry Hills, 7 of 9 guides; Bourke Street Bakery, Surry Hills, 7 of 9 guides; Flour and Stone, Woolloomooloo, 7 of 9 guides; Humble Bakery, Surry Hills, 7 of 9 guides.",
+    "03.png: Deep oxblood red card with cream and golden yellow headline 'And three more they name' over a list with golden yellow count bars: Iggy's Bread, Bronte, 6 of 9 guides; Lode Pies & Pastries, Surry Hills, 6 of 9 guides; Shadow Baking, Darlinghurst, 6 of 9 guides.",
+    "04.png: Deep oxblood red card with cream and golden yellow headline 'See all 7 on one map' and the line '1 pin in Bronte, plus 6 places close together in two green circles of 3' beside a light-mode phone screen showing BiteVault's map of Sydney with one orange bakery pin and two green circles each marked 3.",
+    "05.png: Deep oxblood red card with cream and golden yellow headline 'Tap Follow to add all 7' over a light-mode crop of BiteVault's Follow this collection panel with a teal Follow button.",
+    "06.png: Deep oxblood red card with cream and golden yellow headline 'It sits with your own collections' over a light-mode crop of BiteVault's Place collections list, with 7 best bakeries in Sydney, 7 items, by BiteVault, among them.",
+    "07.png: Deep oxblood red closing card with the BiteVault icon and name, cream and golden yellow headline '50 food collections, free to follow', bitevault.app/guides, 'Available now on iPhone, Android and the web', and the App Store and Google Play badges."
+  ],
+  "story": {
+    "path": "marketing/out/follow-collections/follow-bakeries-sydney/reel.mp4",
+    "sha256": "e994a6acc61dabd63e86c3d1834c91bed948b3d1b6bda78998efd1e196207734",
+    "reviewed": null,
+    "review": null,
+    "critic": null
+  }
+}
