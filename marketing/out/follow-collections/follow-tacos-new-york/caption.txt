@@ -10,7 +10,7 @@ We counted 9 New York food guides and kept the eight places they name most, so t
 4. Birria-Landia, Jackson Heights
 5. Carnitas Ramirez, East Village
 6. Cosme, Flatiron
-7. Empellon Al Pastor, East Village
+7. Empellón Al Pastor, East Village
 8. Taco Mix, East Harlem
 
 To follow it, open bitevault.app/guides/new-york/tacos, tap Save all 8, then follow it with a free account.
