@@ -5,27 +5,30 @@
   "device": "iPhone 18 Pro Max simulator (1320x2868, light mode, 9:41 status bar)",
   "captures": {
     "follow-tonkatsu-tokyo-page.png": {
-      "width": 1320,
-      "height": 2868,
+      "width": 1206,
+      "height": 2622,
+      "device": "BV Marketing Capture iPhone 17 simulator (1206x2622, light mode, 9:41 status bar)",
       "route": "/shared/d02c99e67e54d53900e57d6afda7f457",
-      "state": "signed in, not yet following, light mode, no Google venue photos",
-      "captured": "2026-12-26"
+      "state": "signed in, not yet following, light mode, BiteVault CC0 tonkatsu cover hero, 5 synced venues, no Google venue photos",
+      "captured": "2026-12-29"
     },
     "follow-tonkatsu-tokyo-list.png": {
-      "width": 1320,
-      "height": 2868,
+      "width": 1206,
+      "height": 2622,
+      "device": "BV Marketing Capture iPhone 17 simulator (1206x2622, light mode, 9:41 status bar)",
       "route": "/collections?type=place",
-      "state": "after following; shows 6 best tonkatsu in Tokyo (6 items · by BiteVault) among demo Place collections; Date night ideas omitted",
-      "captured": "2026-12-26"
+      "state": "after following; shows Top 5 tonkatsu in Tokyo (5 items · by BiteVault) among demo Place collections",
+      "captured": "2026-12-29"
     },
     "follow-tonkatsu-tokyo-map.png": {
-      "width": 1320,
-      "height": 2868,
+      "width": 1206,
+      "height": 2622,
+      "device": "BV Marketing Capture iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
       "route": "/map",
-      "state": "Tokyo map filtered to tonkatsu after following; 6 individual red teardrop restaurant pins, 0 clusters, Open now chip scrolled off left edge, fresh WebKit cache",
-      "pins": 6,
-      "tilesChecked": "2026-12-26",
-      "captured": "2026-12-26"
+      "state": "Tokyo map filtered to tonkatsu after following; 5 individual red restaurant pins (0 clusters), Open now text scrolled off left edge, uniform CARTO tiles",
+      "pins": 5,
+      "tilesChecked": "2026-12-29",
+      "captured": "2026-12-29"
     },
     "follow-tonkatsu-tokyo-film-page-before.png": {
       "width": 1206,
@@ -70,36 +73,30 @@
       "captured": "2026-12-26"
     },
     "follow-tacos-new-york-page.png": {
-      "width": 1320,
-      "height": 2868,
-      "device": "iPhone 18 Pro Max simulator (1320x2868, light mode, 9:41 status bar)",
-      "build": "v31.1.10",
-      "commit": "47c5899",
+      "width": 1206,
+      "height": 2622,
+      "device": "BV Marketing Capture iPhone 17 simulator (1206x2622, light mode, 9:41 status bar)",
       "route": "/shared/f2365e39493cb963e501f597c6b199c6",
-      "state": "signed in, not yet following, light mode, BiteVault CC0 tacos cover hero, no Google venue photos",
-      "captured": "2026-12-26"
+      "state": "signed in, not yet following, light mode, BiteVault CC0 tacos cover hero, 7 synced venues (Cosme removed), no Google venue photos",
+      "captured": "2026-12-29"
     },
     "follow-tacos-new-york-list.png": {
-      "width": 1320,
-      "height": 2868,
-      "device": "iPhone 18 Pro Max simulator (1320x2868, light mode, 9:41 status bar)",
-      "build": "v31.1.10",
-      "commit": "47c5899",
+      "width": 1206,
+      "height": 2622,
+      "device": "BV Marketing Capture iPhone 17 simulator (1206x2622, light mode, 9:41 status bar)",
       "route": "/collections?type=place",
-      "state": "after following; shows 8 best tacos in New York (8 items · by BiteVault) among demo Place collections; Date night ideas omitted",
-      "captured": "2026-12-26"
+      "state": "after following; shows 7 best tacos in New York (7 items · by BiteVault) among demo Place collections",
+      "captured": "2026-12-29"
     },
     "follow-tacos-new-york-map.png": {
       "width": 1206,
       "height": 2622,
-      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
-      "build": "v31.1.10",
-      "commit": "47c5899",
+      "device": "BV Marketing Capture iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
       "route": "/map",
-      "state": "New York map filtered to tacos after following; 8 real venues (3 individual red teardrop pins + 1 teal cluster of 5), Open now chip scrolled off left edge, uniform CARTO tiles",
-      "pins": 8,
-      "tilesChecked": "2026-12-26",
-      "captured": "2026-12-26"
+      "state": "New York map filtered to tacos after following; 7 synced venues (3 red restaurant pins + 1 green cluster of 4), Open now text scrolled off left edge, uniform CARTO tiles",
+      "pins": 7,
+      "tilesChecked": "2026-12-29",
+      "captured": "2026-12-29"
     },
     "follow-tacos-new-york-film-page-before.png": {
       "width": 1206,
@@ -163,36 +160,30 @@
       "tilesChecked": "2026-12-28"
     },
     "follow-bakeries-sydney-page.png": {
-      "width": 1320,
-      "height": 2868,
-      "device": "iPhone 18 Pro Max simulator (1320x2868, light mode, 9:41 status bar)",
-      "build": "v31.1.10",
-      "commit": "47c5899",
+      "width": 1206,
+      "height": 2622,
+      "device": "BV Marketing Capture iPhone 17 simulator (1206x2622, light mode, 9:41 status bar)",
       "route": "/shared/3127018797e6274085af462b4133cbf7",
-      "state": "signed in, not yet following, light mode, BiteVault CC0 croissants cover hero, no Google venue photos",
-      "captured": "2026-12-28"
+      "state": "signed in, not yet following, light mode, BiteVault CC0 croissants cover hero, 8 synced venues (Rollers Bakehouse added), no Google venue photos",
+      "captured": "2026-12-29"
     },
     "follow-bakeries-sydney-list.png": {
-      "width": 1320,
-      "height": 2868,
-      "device": "iPhone 18 Pro Max simulator (1320x2868, light mode, 9:41 status bar)",
-      "build": "v31.1.10",
-      "commit": "47c5899",
+      "width": 1206,
+      "height": 2622,
+      "device": "BV Marketing Capture iPhone 17 simulator (1206x2622, light mode, 9:41 status bar)",
       "route": "/collections?type=place",
-      "state": "after following; shows 7 best bakeries in Sydney (7 items · by BiteVault) among demo Place collections; Date night ideas omitted",
-      "captured": "2026-12-28"
+      "state": "after following; shows 8 best bakeries in Sydney (8 items · by BiteVault) among demo Place collections",
+      "captured": "2026-12-29"
     },
     "follow-bakeries-sydney-map.png": {
       "width": 1206,
       "height": 2622,
-      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
-      "build": "v31.1.10",
-      "commit": "47c5899",
+      "device": "BV Marketing Capture iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
       "route": "/map",
-      "state": "Sydney map filtered to bakery after following and zoomed +1; 7 real open bakeries (1 orange bakery pin in Bronte + 2 separated green clusters of 3 across Surry Hills, Darlinghurst and Woolloomooloo), Open now scrolled off left edge naturally, uniform CARTO tiles",
-      "pins": 7,
-      "tilesChecked": "2026-12-28",
-      "captured": "2026-12-28"
+      "state": "Sydney map filtered to bakeries after following; 8 synced bakeries (2 orange bakery pins in Manly and Bronte + 2 green clusters of 3), Open now text scrolled off left edge, uniform CARTO tiles",
+      "pins": 8,
+      "tilesChecked": "2026-12-29",
+      "captured": "2026-12-29"
     },
     "ny-cinema": {
       "type": "recordings",
@@ -214,36 +205,30 @@
       "tilesChecked": "2026-12-28"
     },
     "follow-udon-tokyo-page.png": {
-      "width": 1320,
-      "height": 2868,
-      "device": "iPhone 18 Pro Max simulator (1320x2868, light mode, 9:41 status bar)",
-      "build": "v31.1.10",
-      "commit": "47c5899",
+      "width": 1206,
+      "height": 2622,
+      "device": "BV Marketing Capture iPhone 17 simulator (1206x2622, light mode, 9:41 status bar)",
       "route": "/shared/e69632e2e8d425eecd8a80aec338e349",
-      "state": "signed in, not yet following, light mode, BiteVault CC0 udon cover hero, no Google venue photos",
-      "captured": "2026-12-28"
+      "state": "signed in, not yet following, light mode, BiteVault CC0 udon cover hero, 6 synced venues (Udon Yamacho added, Udon Sumita removed), no Google venue photos",
+      "captured": "2026-12-29"
     },
     "follow-udon-tokyo-list.png": {
-      "width": 1320,
-      "height": 2868,
-      "device": "iPhone 18 Pro Max simulator (1320x2868, light mode, 9:41 status bar)",
-      "build": "v31.1.10",
-      "commit": "47c5899",
+      "width": 1206,
+      "height": 2622,
+      "device": "BV Marketing Capture iPhone 17 simulator (1206x2622, light mode, 9:41 status bar)",
       "route": "/collections?type=place",
-      "state": "after following; shows 6 best udon in Tokyo (6 items · by BiteVault) among demo Place collections; Date night ideas omitted",
-      "captured": "2026-12-28"
+      "state": "after following; shows 6 best udon in Tokyo (6 items · by BiteVault) among demo Place collections",
+      "captured": "2026-12-29"
     },
     "follow-udon-tokyo-map.png": {
       "width": 1206,
       "height": 2622,
-      "device": "iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
-      "build": "v31.1.10",
-      "commit": "47c5899",
+      "device": "BV Marketing Capture iPhone 17 simulator (1206x2622, light mode, Large text, 9:41 status bar)",
       "route": "/map",
-      "state": "Tokyo map filtered to udon after following; 6 real open udon spots (1 red restaurant pin in Akabane + 2 green clusters of 3 and 2 in central Tokyo), Open now scrolled 100% off left edge naturally (right=0), uniform CARTO tiles",
+      "state": "Tokyo map filtered to udon after following; 6 individual red restaurant pins (0 clusters), Open now text scrolled off left edge, uniform CARTO tiles",
       "pins": 6,
-      "tilesChecked": "2026-12-28",
-      "captured": "2026-12-28"
+      "tilesChecked": "2026-12-29",
+      "captured": "2026-12-29"
     }
   }
 }
