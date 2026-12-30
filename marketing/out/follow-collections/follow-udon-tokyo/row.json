@@ -30,7 +30,7 @@
     },
     {
       "path": "marketing/out/follow-collections/follow-udon-tokyo/06.png",
-      "sha256": "0df3e5720e0cff9e630a8472c6e1793645274ac8325700877b97064c65e990c9"
+      "sha256": "72fb8cefa15842ea0c2ac0a891971bfbf91ce17fa822393c28e2931519d4b84c"
     },
     {
       "path": "marketing/out/follow-collections/follow-udon-tokyo/07.png",
@@ -49,7 +49,7 @@
   ],
   "story": {
     "path": "marketing/out/follow-collections/follow-udon-tokyo/reel.mp4",
-    "sha256": "61b117506f5e92268678aeb72534c7bdc80412765c8daa13f38834c616ce8d7b",
+    "sha256": "bdfcf65d4f772bd303169cff7ea1e3fd0ebbd7fcf0b7f4c7533536c87b0bd177",
     "reviewed": null,
     "review": null,
     "critic": null
