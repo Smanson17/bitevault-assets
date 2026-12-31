@@ -1,0 +1,9 @@
+Opening TikTok b-roll clip (0.00s - 4.40s)
+Name: Tokyo Shibuya Crossing Scramble & Shibuya 109 Roads View - 4K Japan Travel
+Source: Wikimedia Commons
+File / ID: File:Tokyo Shibuya Crossing Scramble & Shibuya 109 Roads View - 4K Japan Travel.webm
+URL: https://commons.wikimedia.org/wiki/File:Tokyo_Shibuya_Crossing_Scramble_%26_Shibuya_109_Roads_View_-_4K_Japan_Travel.webm
+Author: Japan Travel Rec (uploader: 冷床系)
+Native resolution: 3840x2160 (4K)
+Extract window & crop: 48.0s - 52.6s (30 fps), cropped at 660x1434 (offset 2540,0) - zero upscaling
+Licence: Creative Commons Attribution 3.0 Unported (CC BY 3.0) - https://creativecommons.org/licenses/by/3.0/
